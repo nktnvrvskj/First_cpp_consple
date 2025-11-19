@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "First_cpp_consple", "First_cpp_consple\First_cpp_consple.vcxproj", "{BEBCFBC3-FBE2-4347-9652-2F697E665C62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Debug|x64 = Debug|x64
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Debug|Win32.ActiveCfg = Debug|Win32
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Debug|Win32.Build.0 = Debug|Win32
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Debug|x64.ActiveCfg = Debug|x64
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Debug|x64.Build.0 = Debug|x64
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Release|Win32.ActiveCfg = Release|Win32
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Release|Win32.Build.0 = Release|Win32
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Release|x64.ActiveCfg = Release|x64
+		{BEBCFBC3-FBE2-4347-9652-2F697E665C62}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
